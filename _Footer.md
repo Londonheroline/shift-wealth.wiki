@@ -1,0 +1,1 @@
+Shift the wealth provides opportunity for underdeveloped countries to embrace cryptocurrency to make there life's better
